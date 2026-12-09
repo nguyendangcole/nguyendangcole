@@ -22,7 +22,7 @@
 
 I am a **Computer Engineering student** from Vietnam 🇻🇳 passionate about **Artificial Intelligence and Deep Learning**, currently **seeking an AI/DL Internship** to apply my academic foundation and hands-on project experience to real-world problems. I enjoy building end-to-end ML/DL pipelines—from data exploration and model training in PyTorch to deploying practical applications.
 
-- 🎯 **Current Goal**: Seeking an **AI / Deep Learning Intern** position where I can learn from experienced engineers and contribute to impactful products.
+- 🎯 **Current Goal**: Seeking an **AI / Deep Learning Intern/Research** position where I can learn from experienced engineers and contribute to impactful products.
 - 🔭 **Current Focus**: Building and benchmarking Deep Learning models across Computer Vision, Monocular Depth Estimation, and Multimodal Learning (CO3133).
 - 🌱 **Learning Path**: Deepening my understanding of PyTorch, Vision Transformers, multimodal fusion, and scalable ML systems.
 
