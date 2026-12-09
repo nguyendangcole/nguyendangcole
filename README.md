@@ -20,12 +20,12 @@
 
 ### 👨‍💻 About Me
 
-I am a passionate **Computer Engineering student** from Vietnam 🇻🇳 with a strong interest in software development and building impactful, real-world applications. I enjoy exploring different areas of technology, from web development to data-driven systems, and continuously expanding my skill set.
+I am a **Computer Engineering student** from Vietnam 🇻🇳 passionate about **Artificial Intelligence and Deep Learning**, currently **seeking an AI/DL Internship** to apply my academic foundation and hands-on project experience to real-world problems. I enjoy building end-to-end ML/DL pipelines—from data exploration and model training in PyTorch to deploying practical applications.
 
-- 🔭 **Current Focus**: Working on personal and academic projects to strengthen my problem-solving and development skills.
-- 🌱 **Learning Path**: Diving deeper into system design, advanced programming concepts, and exploring fields like AI and Machine Learning.
-- 👯 **Collaboration**: Open to collaborating on projects and contributing to open-source communities.
-- 💬 **Let's Talk**: Feel free to reach out to discuss software development, tech, or new ideas!
+- 🎯 **Current Goal**: Seeking an **AI / Deep Learning Intern** position where I can learn from experienced engineers and contribute to impactful products.
+- 🔭 **Current Focus**: Building and benchmarking Deep Learning models across Computer Vision, Monocular Depth Estimation, and Multimodal Learning (CO3133).
+- 🌱 **Learning Path**: Deepening my understanding of PyTorch, Vision Transformers, multimodal fusion, and scalable ML systems.
+- 👯 **Collaboration**: Always open to collaborating on AI/ML projects, hackathons, and student research.
 - 📫 **Contact**: [nguyenduydang225@gmail.com](mailto:nguyenduydang225@gmail.com)
 
 ---
@@ -48,6 +48,7 @@ I am a passionate **Computer Engineering student** from Vietnam 🇻🇳 with a 
   <br>
   <!-- AI & Machine Learning -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -68,6 +69,15 @@ I am a passionate **Computer Engineering student** from Vietnam 🇻🇳 with a 
 
 <div align="center">
 
+#### 🤖 AI, Machine Learning & Deep Learning
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[CO3133 Deep Learning Portfolio](https://github.com/nguyendangcole/deeplearning-assignment)** | Coursework portfolio ([Live](https://nguyendangcole.github.io/deeplearning-assignment/)): 5-architecture benchmark from scratch (Linear, MLP, CNN, LSTM, ViT), Depth Estimation & Multimodal Learning | `PyTorch`, `Python`, `React`, `TypeScript` |
+| **[SUN RGB-D Depth Estimation](https://github.com/nguyendangcole/nguyen-assignment2-deeplearning)** | Monocular Depth Estimation pipeline on SUN RGB-D with EDA, transfer learning, and controlled ablation experiments | `PyTorch`, `Computer Vision`, `Python` |
+| **[Heart Disease Prediction](https://github.com/nguyendangcole/Heart-Disease-Prediction-using-ML--practice)** | ML project to predict heart disease | `Python`, `Scikit-learn` |
+| **[Assignment P4AI](https://github.com/nguyendangcole/assignment-P4AI)** | Group assignment for AI project | `Python`, `AI/ML` |
+
 #### 🌐 Web Development
 
 | Project | Description | Tech Stack |
@@ -79,13 +89,6 @@ I am a passionate **Computer Engineering student** from Vietnam 🇻🇳 with a 
 | **[Naver Hackathon 2025](https://github.com/Naammmdz/naver-hackathon-2025)** | Collaboration Hackathon project 2025 | `TypeScript` |
 | **[Smart Parking IoT](https://github.com/nguyendangcole/Smart-parking-iot)** | Smart parking management system | `React`, `TypeScript`, `Supabase` |
 | **[Smart Irrigation IoT](https://github.com/nguyendangcole/smart_irrigation_iot)** | AI-powered irrigation system (Group project) | `TypeScript`, `Python`, `AI`, `IoT` |
-
-#### 🤖 AI & Machine Learning
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Heart Disease Prediction](https://github.com/nguyendangcole/Heart-Disease-Prediction-using-ML--practice)** | ML project to predict heart disease | `Python`, `Scikit-learn` |
-| **[Assignment P4AI](https://github.com/nguyendangcole/assignment-P4AI)** | Group assignment for AI project | `Python`, `AI/ML` |
 
 </div>
 
