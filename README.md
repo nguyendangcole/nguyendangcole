@@ -73,8 +73,9 @@ I am a **Computer Engineering student** from Vietnam 🇻🇳 passionate about *
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[CO3133 Deep Learning Portfolio](https://github.com/nguyendangcole/deeplearning-assignment)** | Coursework portfolio ([Live](https://nguyendangcole.github.io/deeplearning-assignment/)): 5-architecture benchmark from scratch (Linear, MLP, CNN, LSTM, ViT), Depth Estimation & Multimodal Learning | `PyTorch`, `Python`, `React`, `TypeScript` |
-| **[SUN RGB-D Depth Estimation](https://github.com/nguyendangcole/nguyen-assignment2-deeplearning)** | Monocular Depth Estimation pipeline on SUN RGB-D with EDA, transfer learning, and controlled ablation experiments | `PyTorch`, `Computer Vision`, `Python` |
+| **[MODA — Fashion Retail AI System](https://github.com/nguyendangcole/Project-retail_system_HK261)** | Multimodal AI assistant (FashionSigLIP, Grounding DINO, Qwen3-1.7B, BGE Reranker, RAG) & In-Store RFID Self-Scan Kiosk ([Video Demo](https://drive.google.com/file/d/1BM6opLgyo2e-zRJ4NIym4MoXUCcbhf6t/view)) | `Python`, `PyTorch`, `FastAPI`, `Next.js`, `Qdrant` |
+| **[CO3133 Deep Learning Portfolio](https://github.com/nguyendangcole/deeplearning-assignment)** | Coursework hub ([Live Web](https://nguyendangcole.github.io/deeplearning-assignment/)): 5-architecture benchmark from scratch (Linear, MLP, CNN, LSTM, ViT), Depth Estimation & Multimodal Learning ([A1 Video](https://youtu.be/aOAxYFO0zQs) · [A2 Video](https://youtu.be/EIRoxb_Geck) · [A3 Video](https://youtu.be/nVeZtc6xXV4)) | `PyTorch`, `Python`, `React`, `TypeScript` |
+| **[SUN RGB-D Depth Estimation](https://github.com/nguyendangcole/nguyen-assignment2-deeplearning)** | Monocular Depth Estimation pipeline on SUN RGB-D with EDA, transfer learning, and controlled ablation experiments ([Live Web](https://nguyendangcole.github.io/deeplearning-assignment/) · [Video Demo](https://youtu.be/EIRoxb_Geck)) | `PyTorch`, `Computer Vision`, `Python` |
 | **[Heart Disease Prediction](https://github.com/nguyendangcole/Heart-Disease-Prediction-using-ML--practice)** | ML project to predict heart disease | `Python`, `Scikit-learn` |
 | **[Assignment P4AI](https://github.com/nguyendangcole/assignment-P4AI)** | Group assignment for AI project | `Python`, `AI/ML` |
 
