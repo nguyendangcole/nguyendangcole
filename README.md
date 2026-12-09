@@ -25,7 +25,7 @@ I am a **Computer Engineering student** from Vietnam 🇻🇳 passionate about *
 - 🎯 **Current Goal**: Seeking an **AI / Deep Learning Intern** position where I can learn from experienced engineers and contribute to impactful products.
 - 🔭 **Current Focus**: Building and benchmarking Deep Learning models across Computer Vision, Monocular Depth Estimation, and Multimodal Learning (CO3133).
 - 🌱 **Learning Path**: Deepening my understanding of PyTorch, Vision Transformers, multimodal fusion, and scalable ML systems.
-- 👯 **Collaboration**: Always open to collaborating on AI/ML projects, hackathons, and student research.
+
 - 📫 **Contact**: [nguyenduydang225@gmail.com](mailto:nguyenduydang225@gmail.com)
 
 ---
